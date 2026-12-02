@@ -5,7 +5,6 @@ using namespace std;
 int main()
 {
     Node *root = nullptr;
-    int choice;
 
     cout << "\n  Binary Search Tree (BST)  \n";
 
