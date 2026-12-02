@@ -36,7 +36,7 @@ Node *insertRec(Node *temp, int item)
   return temp;
 }
 
-void insertHlp(Node *root)
+void insertHlp(Node *&root)
 {
   cout << "Enter item for insert: ";
   int item;
@@ -91,7 +91,7 @@ Node *deleteRec(Node *temp, int item)
   return temp;
 }
 
-void deleteHlp(Node *root)
+void deleteHlp(Node *&root)
 {
   cout << "Enter item for delete: ";
   int item;

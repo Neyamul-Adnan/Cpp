@@ -8,7 +8,7 @@ int main()
 
     cout << "\n  Binary Search Tree (BST)  \n";
 
-    for (int i = 0; i <= 10; i++)
+    for (int i = 0; i <= 5; i++)
     {
         insert(root);
     }
