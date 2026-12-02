@@ -145,6 +145,7 @@ void preOrderTraversal(Node *temp)
         preOrderTraversal(temp->left);
         preOrderTraversal(temp->right);
     }
+    
 }
 
 void inOrderTraversal(Node *temp)

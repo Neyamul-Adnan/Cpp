@@ -60,7 +60,7 @@ using namespace std;
     }
 
     int extractMax(vector<int>& A)
-    {
+    { 
         if (A.empty())
         {
             cout << "Heap is empty" << endl;
