@@ -16,7 +16,7 @@ int main()
         cin >> data[i];
     }
 
-    cout << "Now enter elements to search: ";
+    cout << "Now enter elements to Linear search: ";
     int item;
     cin >> item;
 

@@ -35,9 +35,11 @@ int main()
                 min = j;
             }
         }
-        temp = element[min];
+        swap(element[j] , element[min])
+        /*temp = element[min];
         element[min] = element[i];
         element[i] = temp;
+        */
     }
 
     cout << "After Selection sorting the elements are:" << endl;

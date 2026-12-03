@@ -32,9 +32,7 @@ int main()
             if (element[j] > element[j + 1])
             {
 
-                temp = element[j];
-                element[j] = element[j + 1];
-                element[j + 1] = temp;
+                swap(element[j], element[j+1]);
             }
         }
     }
