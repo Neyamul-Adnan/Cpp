@@ -35,7 +35,7 @@ int main()
                 min = j;
             }
         }
-        swap(element[j] , element[min])
+        swap(element[i] , element[min]);
         /*temp = element[min];
         element[min] = element[i];
         element[i] = temp;
