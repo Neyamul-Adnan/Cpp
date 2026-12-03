@@ -17,32 +17,33 @@ int fibo(int index)
 {
     if (index == 0)
     {
-        return 0;
+        return 1;
     }
     else if (index == 1)
     {
         return 1;
     }
+
     else
     {
         return fibo(index - 1) + fibo(index - 2);
     }
 }
 
-int printNum(int n)
+void printNum(int n)
 {
-    if (n > 0)
+    while (n > 0)
     {
-        cout << n << " ";
+        cout << n;
         printNum(n - 1);
     }
 }
 
-int printJava(int n)
+void printJava(int n)
 {
-    if (n > 0)
+    while (n > 0)
     {
-        cout << " java ";
+        cout << "JAVA ";
         printJava(n - 1);
     }
 }
